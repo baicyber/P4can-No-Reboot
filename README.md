@@ -68,11 +68,6 @@ TLSSC 恢复只做 `0x331` 的读-改-重发：**车发一帧，我们改一帧*
 
 **最新版（推荐）** 在 [Releases 页面](https://github.com/baicyber/P4can-No-Reboot/releases/latest) 下载
 
-> [!WARNING]
-> **微雪ESP32-P4-C6专用**（不同版本不可通刷，其他设备请自己移植）。
-> 
-> **32M和16M版本** —— 分区表 不匹配， 烧进去连 bootloader 都起不来，只能用 USB 重新救回来，确认好自己的对应版本。
-
 ---
 
 ## 致谢
