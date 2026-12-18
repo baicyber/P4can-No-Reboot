@@ -9,7 +9,7 @@
 ---
 
 > [!NOTE]
-> 所有源码已开放给上游最新版，需要源码去上游拿就好了 [P4can-universal-unlock](https://github.com/06066060606060/P4can-universal-unlock) 仅做过小范围实车测试，请自行评估风险。TLSSC 免重启的最小修复仍见 [upstream PR #15](https://github.com/06066060606060/P4can-universal-unlock/pull/15)。
+> 所有源码已开放给上游最新版v3.39.0，需要源码去上游拿就好了 [P4can-universal-unlock](https://github.com/06066060606060/P4can-universal-unlock) 仅做过小范围实车测试，请自行评估风险。TLSSC 免重启的最小修复仍见 [upstream PR #15](https://github.com/06066060606060/P4can-universal-unlock/pull/15)。
 
 **样本更新: 目前所有内测已确定解决大多数重启，收到11个样本和视频（明显解决上电重启问题，但仍有部分概率重启，尤其是USB供电和300.12系统，无法做到100%）**
 ## 最新版更新（v3.29.3）
