@@ -45,7 +45,7 @@
 - **后雾灯左滚轮双击**、**整页翻译补齐**、**Wi-Fi 热点自动休眠 / 上电恢复**、**爆闪 2–15 秒与手动停止档**、**前端慢滑回滚修复** 等等。
 
 > [!NOTE]
-> 本版含 [P4can-universal-unlock](https://github.com/06066060606060/P4can-universal-unlock) 作者内测源码移植的功能，**（仅灯光和UI部分没开源，需要等上游先开源，其余全部开源可查）**；仅做过小范围实车测试，请自行评估风险。TLSSC 免重启的最小修复仍见 [upstream PR #15](https://github.com/06066060606060/P4can-universal-unlock/pull/15)。
+> 所有源码已开放给上游最新版，需要源码去上游拿就好了[P4can-universal-unlock](https://github.com/06066060606060/P4can-universal-unlock) 仅做过小范围实车测试，请自行评估风险。TLSSC 免重启的最小修复仍见 [upstream PR #15](https://github.com/06066060606060/P4can-universal-unlock/pull/15)。
 
 ---
 
