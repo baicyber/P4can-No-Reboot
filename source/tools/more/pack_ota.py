@@ -34,6 +34,7 @@ import subprocess
 import sys
 import zlib
 from pathlib import Path
+from typing import NoReturn
 
 HERE = Path(__file__).resolve().parent            # tools/more
 REPO = HERE.parents[1]                            # 仓库根
@@ -79,7 +80,7 @@ def say(msg=""):
     print(msg, flush=True)
 
 
-def die(msg, code=1):
+def die(msg, code=1) -> NoReturn:
     print("\n[FAIL] " + msg, file=sys.stderr, flush=True)
     sys.exit(code)
 
@@ -339,10 +340,13 @@ def preflight():
     if not SRC.is_dir():
         die("找不到源码目录 %s" % SRC)
     core = run([str(ACLI), "core", "list"])
-    if "esp32:esp32" not in core:
+    match = re.search(r"^\s*esp32:esp32[ \t]+(\S+)", core, re.MULTILINE)
+    if not match:
         die("未安装 esp32 core")
-    line = [l for l in core.splitlines() if "esp32:esp32" in l]
-    say("      arduino-cli  ok    %s" % (line[0].split()[1] if line else ""))
+    version = match.group(1)
+    if not re.fullmatch(r"\d+\.\d+\.\d+", version) or tuple(map(int, version.split("."))) < (3, 3, 13):
+        die(f"Arduino-ESP32 {version} 不符合要求；请安装 3.3.13 或更新的稳定版（含 TWAI 接收修复）")
+    say(f"      arduino-cli  ok    {version}")
     say("      源码         %s" % SRC.name)
     say("      FQBN         app5M_fat24M_32MB / 32M / PSRAM / hwcdc")
 

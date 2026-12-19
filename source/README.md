@@ -336,7 +336,7 @@ FQBN 与页面指纹，刷完可以对照页面上的版本号核对。
 
 ## 从源码编译
 
-需要 **Arduino-ESP32 core 3.3.12** 与 `arduino-cli`（或 Arduino IDE 2.x）。
+需要 **Arduino-ESP32 core 3.3.13 或更新的稳定版**与 `arduino-cli`（或 Arduino IDE 2.x）。3.3.13 捆绑的 ESP-IDF 已修复传统 TWAI 驱动的接收缓冲区处理；使用旧 core 构建可能触发栈保护 PANIC。请用更新后的 core 重新编译，已发布的旧 `.bin` 不会随 core 更新。
 
 ```text
 esp32:esp32:esp32p4:ChipVariant=postv3,FlashSize=32M,PartitionScheme=app5M_fat24M_32MB,PSRAM=enabled,USBMode=hwcdc,CDCOnBoot=cdc,FlashMode=qio
